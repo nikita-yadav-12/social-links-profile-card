@@ -77,7 +77,7 @@ main {
     width: 100%;
 }
 
-.social-link-button:hover {
+.social-link-button:hover, .social-link-button:focus-visible{
     background-color: hsl(75, 94%, 57%);
     color: hsl(0, 0%, 20%);
 }
